@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chandan Mishra | Digital Marketing Specialist</title>
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #1a1a1a, #333);
+    color: #f1f1f1;
+    line-height: 1.6;
+    padding: 40px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .resume {
+    background: #222;
+    border-radius: 20px;
+    max-width: 800px;
+    width: 100%;
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.1);
+    animation: fadeInUp 1s ease;
+    position: relative;
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* 🔥 Profile photo styling */
+  .profile-photo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  .profile-photo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #00ff99;
+    box-shadow: 0 0 20px rgba(0,255,153,0.5);
+    animation: glow 2s infinite alternate;
+    object-fit: cover;
+  }
+  @keyframes glow {
+    0% { box-shadow: 0 0 15px rgba(0,255,153,0.5); }
+    100% { box-shadow: 0 0 35px rgba(0,255,153,1); }
+  }
+
+  h1 { font-size: 2em; color: #00ff99; text-align: center; margin-bottom: 10px; }
+
+  .contact {
+    text-align: center;
+    font-size: 0.95em;
+    color: #ccc;
+  }
+  .contact a { color: #00ccff; text-decoration: none; transition: color 0.3s; }
+  .contact a:hover { color: #00ff99; }
+
+  hr {
+    border: 0;
+    border-top: 1px solid #444;
+    margin: 25px 0;
+    opacity: 0.6;
+  }
+
+  h2 {
+    color: #00ccff;
+    margin-bottom: 10px;
+    font-size: 1.3em;
+    position: relative;
+  }
+  h2::after {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 2px;
+    background: #00ff99;
+    left: 0;
+    bottom: -5px;
+    border-radius: 10px;
+  }
+
+  ul { list-style: none; margin-top: 10px; }
+  li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+    border-left: 2px solid #00ff99;
+    transition: all 0.3s;
+  }
+  li:hover {
+    background: rgba(0,255,153,0.05);
+    transform: translateX(5px);
+  }
+
+  .section { margin-bottom: 25px; animation: fadeIn 1.2s ease; }
+  @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+  .highlight { color: #00ff99; }
+  .footer { text-align: center; font-size: 0.85em; color: #777; margin-top: 15px; }
+
+  /* Floating WhatsApp button */
+  .whatsapp-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25D366;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 15px rgba(37, 211, 102, 0.8);
+    cursor: pointer;
+    animation: pulse 2s infinite;
+    transition: transform 0.3s;
+    z-index: 999;
+  }
+  .whatsapp-btn:hover { transform: scale(1.1); }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 10px rgba(37,211,102,0.8); }
+    50% { box-shadow: 0 0 25px rgba(37,211,102,1); }
+    100% { box-shadow: 0 0 10px rgba(37,211,102,0.8); }
+  }
+  .whatsapp-btn img { width: 35px; height: 35px; }
+
+  @media (max-width: 600px) {
+    .resume { padding: 25px; }
+    h1 { font-size: 1.6em; }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="resume">
+  <!-- 🔥 Add your photo -->
+  <div class="profile-photo">
+    <img src="https://tinyurl.com/3rn5u3mc" alt="Chandan Mishra">
+  </div>
+
+  <h1>Chandan Mishra</h1>
+  <p class="contact">
+    📍 Faridabad, Haryana | 📞 +91-8510875157 | ✉️ 
+    <a href="mailto:chandan965418@gmail.com">chandan965418@gmail.com</a><br>
+    🌐 <a href="https://www.linkedin.com/in/chandan-m12" target="_blank">LinkedIn Profile</a>
+  </p>
+
+  <hr>
+
+  <div class="section">
+    <h2>🎯 Profile Summary</h2>
+    <p>Hands-on digital marketer with <span class="highlight">~2 years of experience</span> driving ROI-focused campaigns for FMCG brands like <b>MDH</b> and <b>RPure</b>. Skilled in <b>Google Ads</b>, <b>Meta Ads</b>, <b>SEO</b>, and <b>content strategy</b> to generate leads and reduce acquisition costs.</p>
+  </div>
+
+  <div class="section">
+    <h2>🛠 Core Skills</h2>
+    <ul>
+      <li>Google Ads (Search, Display, Remarketing)</li>
+      <li>Facebook & Instagram Paid Ads</li>
+      <li>SEO (On-page, Off-page, Keyword Research)</li>
+      <li>Campaign Strategy & Performance Optimization</li>
+      <li>Content Marketing & Blog Writing</li>
+      <li>Landing Page & CRO Fundamentals</li>
+      <li>Google Analytics & Data-Driven Reporting</li>
+      <li>Team Coordination & Creative Briefing</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>📈 Professional Experience</h2>
+    <p><b>Digital Marketing Executive</b><br>
+    <i>March 2024 – Present | Faridabad, Haryana</i></p>
+    <ul>
+      <li>Planned & executed paid ad campaigns (Google & Facebook) for MDH & RPure, managing ₹8–10 lakh/month ad spend.</li>
+      <li>Increased qualified leads by ~30% within 3 months through optimized strategy & ad creatives.</li>
+      <li>Reduced average CPC by ~15% by refining bidding and audience segmentation.</li>
+      <li>Collaborated with creative teams for engaging ad copies & landing pages.</li>
+      <li>Managed SEO strategy: keyword research, blog optimization, and backlink building.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🧰 Certifications</h2>
+    <ul>
+      <li>Google Ads Search Certification (2025)</li>
+      <li>Meta Certified Digital Marketing Associate (2025)</li>
+      <li>HubSpot Content Marketing (2025)</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>📊 Key Tools</h2>
+    <p>Google Ads, Facebook Ads Manager, Google Analytics, SEMrush, Ahrefs, Canva, Mailchimp, WordPress</p>
+  </div>
+
+  <hr>
+
+  <div class="footer">
+    © 2025 | Designed by <span class="highlight">Chandan Mishra</span>
+  </div>
+</div>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/918510875157?text=I%20like%20your%20Html%20Resume" target="_blank" class="whatsapp-btn" title="Chat on WhatsApp">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+</body>
+</html>
